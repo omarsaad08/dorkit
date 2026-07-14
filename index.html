@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>DorkIt — Google Dorking Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;600;700&family=Ubuntu+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="sticky-header">
+        <div class="brand-row">
+          <div class="brand">
+            <div class="brand-mark">🔎</div>
+            <div>
+              <h1>DorkIt</h1>
+              <p>Google dorking dashboard</p>
+            </div>
+          </div>
+          <div class="domain-pill">
+            <span class="pill-label">Active</span>
+            <span id="activeDomainBadge" class="pill-value">example.com</span>
+          </div>
+        </div>
+
+        <span>Target Domain</span>
+        <div class="controls-row">
+          <div class="domain-field-wrapper">
+            <label class="domain-field" for="domainInput">
+              <input id="domainInput" type="text" placeholder="example.com" autocomplete="off" />
+            </label>
+            <button id="setTargetBtn" type="button">Set Target</button>
+          </div>
+        </div>
+
+        <div class="toolbar-row">
+          <div id="totalCounter" class="counter">0 dorks loaded</div>
+          <div class="toolbar-actions">
+            <button id="expandAllBtn" type="button">Expand All</button>
+            <button id="collapseAllBtn" type="button">Collapse All</button>
+          </div>
+        </div>
+
+        <div class="search-row">
+          <input id="searchInput" type="search" placeholder="Filter dorks by keyword..." />
+        </div>
+      </header>
+
+      <main class="main-content">
+
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+        <div id="categories" class="categories"></div>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

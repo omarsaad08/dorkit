@@ -1,0 +1,335 @@
+{
+  "Sensitive Config Files": [
+    "site:target.com ext:env | ext:ini | ext:conf | ext:cfg | ext:config",
+    "site:target.com ext:env.local | ext:env.production | ext:env.development",
+    "site:target.com ext:yaml | ext:yml | ext:toml | ext:properties | ext:prop",
+    "site:target.com ext:xml | ext:json | ext:json5 | ext:hcl | ext:tf",
+    "site:target.com inurl:.env | inurl:config.json | inurl:appsettings",
+    "site:target.com inurl:config.json | inurl:settings.json | inurl:appsettings.json",
+    "site:target.com inurl:application.yml | inurl:bootstrap.yml | inurl:application.properties",
+    "site:target.com inurl:.env | inurl:.env.local | inurl:.env.production | inurl:.env.staging",
+    "site:target.com inurl:web.config | inurl:app.config | inurl:machine.config",
+    "site:target.com inurl:.htaccess | inurl:.htpasswd | inurl:htpasswd.txt",
+    "site:target.com inurl:nginx.conf | inurl:apache.conf | inurl:httpd.conf",
+    "site:target.com inurl:php.ini | inurl:php.conf | inurl:xdebug.ini",
+    "site:target.com inurl:my.cnf | inurl:my.ini | inurl:mysql.cnf",
+    "site:target.com ext:xml intitle:\"index of\" | ext:json intitle:\"index of\"",
+    "site:target.com \"DB_PASSWORD\" | \"DB_HOST\" | \"DATABASE_URL\"",
+    "site:target.com \"AWS_ACCESS_KEY_ID\" | \"AKIA\" | \"aws_secret\"",
+    "site:target.com \"api_key\" | \"apikey\" | \"api_secret\" | \"secret_key\"",
+    "site:target.com \"-----BEGIN RSA PRIVATE KEY-----\" | \"-----BEGIN OPENSSH PRIVATE KEY-----\"",
+    "site:target.com \"Authorization: Bearer\" | \"token\" | \"auth_token\""
+  ],
+  "Source Code & Version Control Exposure": [
+    "site:target.com inurl:.git/config | inurl:.git/HEAD | inurl:.git/index",
+    "site:target.com inurl:.svn/entries | inurl:.hg/store",
+    "site:target.com ext:git | ext:svn | ext:hg",
+    "site:target.com intitle:\"index of\" \".git\"",
+    "site:target.com \"index of\" \"source code\" | \"index of\" \"repository\"",
+    "site:target.com inurl:.bzr | inurl:CVS/Root | inurl:_darcs"
+  ],
+  "Database Dumps & SQL": [
+    "site:target.com ext:sql | ext:sql.gz | ext:sql.zip | ext:dump | ext:backup",
+    "site:target.com intitle:\"index of\" \"dump\" | intitle:\"index of\" \"sql\"",
+    "site:target.com ext:mdb | ext:db | ext:sqlite | ext:sqlite3",
+    "site:target.com \"phpMyAdmin\" \"root@\" | \"phpMyAdmin\" \"localhost\"",
+    "site:target.com inurl:backup.sql | inurl:dump.sql | inurl:database.sql | inurl:db.sql",
+    "site:target.com inurl:.sql | inurl:.sql.gz | inurl:.sql.zip | inurl:.sql.tar.gz"
+  ],
+  "Log Files": [
+    "site:target.com ext:log | ext:logs | ext:txt intitle:\"log\"",
+    "site:target.com \"PHP Fatal error\" | \"Stack trace:\" | \"Traceback\"",
+    "site:target.com \"error.log\" | \"access.log\" | \"debug.log\"",
+    "site:target.com intitle:\"index of\" \"log\" \"target.com\"",
+    "site:target.com \"Line\" \"File\" \"Fatal\" \"PHP\" | \"Exception in thread\"",
+    "site:target.com \"BUILD_NUMBER\" \"JOB_NAME\" ext:log"
+  ],
+  "Admin Panels & Auth Endpoints": [
+    "site:target.com inurl:admin | inurl:administrator | inurl:login | inurl:signin",
+    "site:target.com inurl:portal | inurl:dashboard | inurl:cpanel | inurl:webmail",
+    "site:target.com intitle:\"admin login\" | intitle:\"login panel\" | intitle:\"sign in\"",
+    "site:target.com inurl:wp-login | inurl:wp-admin | inurl:admin.php | inurl:administrator.php",
+    "site:target.com inurl:api/login | inurl:api/auth | inurl:api/token",
+    "site:target.com inurl:/jmx-console | inurl:/web-console | inurl:/admin-console"
+  ],
+  "API Docs & Endpoints": [
+    "site:target.com inurl:swagger | inurl:swagger-ui | inurl:api-docs | inurl:openapi",
+    "site:target.com inurl:graphql | inurl:graphiql | inurl:graphql/console",
+    "site:target.com inurl:rest | inurl:api/v1 | inurl:api/v2 | inurl:api/v3",
+    "site:target.com intitle:\"api documentation\" | intitle:\"api docs\"",
+    "site:target.com ext:wsdl | ext:wadl",
+    "site:target.com \"POST\" \"application/json\" \"200 OK\" inurl:api",
+    "site:target.com inurl:graphql \"query IntrospectionQuery\"",
+    "site:target.com \"__schema\" \"__type\" ext:json",
+    "site:target.com \"swagger\": \"2.0\" ext:json",
+    "site:target.com \"openapi\": ext:json | ext:yaml",
+    "site:target.com ext:postman_collection.json | inurl:postman_environment",
+    "site:target.com inurl:insomnia.json"
+  ],
+  "Cloud Storage & Buckets": [
+    "site:s3.amazonaws.com \"target.com\" | \"target\"",
+    "site:blob.core.windows.net \"target.com\"",
+    "site:storage.googleapis.com \"target.com\"",
+    "site:target.com inurl:s3 | inurl:bucket | inurl:storage | inurl:azure",
+    "site:target.com ext:csv intitle:\"index of\" inurl:s3"
+  ],
+  "Backups & Archives": [
+    "site:target.com ext:bak | ext:backup | ext:old | ext:orig | ext:save",
+    "site:target.com ext:zip | ext:tar | ext:tar.gz | ext:tgz | ext:rar | ext:7z",
+    "site:target.com intitle:\"index of\" \"backup\" | intitle:\"index of\" \"archive\"",
+    "site:target.com ext:sql.bak | ext:mdb.bak | ext:dump.zip",
+    "site:target.com inurl:old.zip | inurl:backup.zip | inurl:archive.zip | inurl:www.zip",
+    "site:target.com inurl:backup.tar | inurl:backup.tar.gz | inurl:site.tar.gz",
+    "site:target.com inurl:.bak | inurl:.backup | inurl:.old | inurl:.orig | inurl:.save",
+    "site:target.com inurl:.swp | inurl:.swo | inurl:.tmp | inurl:.temp | inurl:.copy",
+    "site:target.com inurl:copy.of | inurl:backup.of | inurl:old.copy | inurl:orig"
+  ],
+  "Jira, Confluence, Atlassian": [
+    "site:target.com inurl:/jira/ | inurl:/confluence/ | inurl:/wiki/ | inurl:/crowd/",
+    "site:target.com inurl:/secure/Dashboard.jspa",
+    "site:target.com intitle:\"Jira\" \"Dashboard\" | intitle:\"Confluence\" \"Dashboard\"",
+    "site:target.com inurl:/plugins/servlet | inurl:/rest/api/2 | inurl:/rest/api/latest"
+  ],
+  "CMS & Framework Fingerprints": [
+    "site:target.com inurl:wp-content | inurl:wp-includes | inurl:wp-json",
+    "site:target.com inurl:administrator/index.php",
+    "site:target.com inurl:node/add | inurl:user/register",
+    "site:target.com inurl:phpmyadmin | inurl:pma | inurl:myadmin",
+    "site:target.com inurl:actuator | inurl:health | inurl:env | inurl:metrics",
+    "site:target.com inurl:trace | inurl:dump | inurl:mappings | inurl:beans",
+    "site:target.com inurl:server-status | inurl:server-info"
+  ],
+  "Error Pages & Debug Info": [
+    "site:target.com intitle:\"Apache2 Ubuntu Default Page\"",
+    "site:target.com intitle:\"IIS Windows Server\" | intitle:\"Welcome to nginx\"",
+    "site:target.com \"PHP Parse error\" | \"Fatal error\" | \"Warning:\" \"on line\"",
+    "site:target.com \"Stack trace\" | \"Traceback\" | \"Exception\" | \"System Info\"",
+    "site:target.com \"Debug mode\" | \"DEBUG = True\" | \"Development mode\"",
+    "site:target.com inurl:phpinfo | inurl:info.php | inurl:phpinfo.php",
+    "site:target.com \"MySQL\" \"error\" | \"PostgreSQL\" \"error\" | \"MongoDB\" \"error\""
+  ],
+  "Parameter-Based Vectors (IDOR, LFI, SSRF, Open Redirect)": [
+    "site:target.com inurl:id= | inurl:uid= | inurl:pid= | inurl:user= | inurl:account=",
+    "site:target.com inurl:redirect= | inurl:return= | inurl:next= | inurl:url= | inurl:goto=",
+    "site:target.com inurl:file= | inurl:path= | inurl:folder= | inurl:dir= | inurl:page=",
+    "site:target.com inurl:view= | inurl:download= | inurl:doc= | inurl:report=",
+    "site:target.com inurl:search= | inurl:query= | inurl:q= | inurl:s=",
+    "site:target.com inurl:callback= | inurl:cb= | inurl:jsonp=",
+    "site:target.com inurl:dest= | inurl:continue= | inurl:return_to=",
+    "site:target.com inurl:host= | inurl:ip= | inurl:domain= | inurl:target=",
+    "site:target.com inurl:token= | inurl:api_key= | inurl:auth=",
+    "site:target.com inurl:order= | inurl:sort= | inurl:column=",
+    "site:target.com inurl:lang= | inurl:locale= | inurl:language=",
+    "site:target.com inurl:include= | inurl:require= | inurl:module=",
+    "site:target.com inurl:xml= | inurl:json= | inurl:data=",
+    "site:target.com inurl:origin= | inurl:referer=",
+    "site:target.com inurl:role= | inurl:permission= | inurl:privilege=",
+    "site:target.com inurl:debug=1 | inurl:test=1 | inurl:dev=1"
+  ],
+  "Internal Docs & Confidential Files": [
+    "site:target.com ext:pdf | ext:doc | ext:docx | ext:ppt | ext:pptx | ext:xls | ext:xlsx",
+    "site:target.com ext:pdf \"confidential\" | \"internal use only\" | \"proprietary\"",
+    "site:target.com ext:docx \"password\" | \"credentials\" | \"login\"",
+    "site:target.com intitle:\"index of\" \"confidential\" | \"restricted\"",
+    "site:target.com \"meeting notes\" ext:pdf | \"incident report\" ext:pdf",
+    "site:target.com \"financial\" ext:xlsx | \"revenue\" ext:xlsx"
+  ],
+  "Webmail & Mail Servers": [
+    "site:target.com inurl:webmail | inurl:roundcube | inurl:squirrelmail | inurl:horde",
+    "site:target.com inurl:mail | inurl:email | inurl:exchange | inurl:owa",
+    "site:target.com ext:eml | ext:msg | ext:mbox",
+    "site:target.com \"Delivered-To\" | \"Received:\" \"by\" intitle:\"index of\""
+  ],
+  "Public Code Repos & Paste Site Leaks": [
+    "\"target.com\" \"api_key\" | \"apikey\" | \"api_secret\" | \"secret\"",
+    "\"target.com\" \"password\" | \"passwd\" | \"pwd\" | \"pass\"",
+    "\"target.com\" \"Authorization: Bearer\" | \"token\" | \"auth_token\"",
+    "\"target.com\" \"AKIA\" | \"ASIA\" | \"aws_access_key\"",
+    "\"target.com\" \"private_key\" | \"ssh-rsa\" | \"BEGIN RSA\"",
+    "\"target.com\" \"jdbc:\" | \"mongodb://\" | \"mysql://\" | \"postgres://\"",
+    "\"target.com\" \"firebase\" \"apiKey\" | \"firebase\" \"authDomain\"",
+    "site:target.com \"ghp_\" | \"gho_\" | \"github_pat_\"",
+    "site:target.com \"xox\" \"slack\"",
+    "site:target.com \"npm_\" ext:npmrc"
+  ],
+  "IoT, Webcams, Printers, Internal Tools": [
+    "site:target.com inurl:view/view.shtml | inurl:viewerframe?mode=",
+    "site:target.com inurl:axis-cgi | inurl:webcam | inurl:video",
+    "site:target.com inurl:printer | inurl:ipp | inurl:print | inurl:cups",
+    "site:target.com inurl:status | inurl:diag | inurl:setup | inurl:config",
+    "site:target.com intitle:\"Network Camera\" | intitle:\"Live View\""
+  ],
+  "VPN, Citrix, Remote Access": [
+    "site:target.com inurl:vpn | inurl:sslvpn | inurl:remote | inurl:portal",
+    "site:target.com inurl:/citrix/ | inurl:/rdweb/ | inurl:/remote/",
+    "site:target.com inurl:/dana-na/ | inurl:/my.policy",
+    "site:target.com inurl:/prx/000/http/localhost",
+    "site:target.com inurl:openvpn | inurl:ovpn | inurl:client.ovpn | inurl:server.ovpn",
+    "site:target.com inurl:wg0.conf | inurl:wireguard | inurl:wg-quick",
+    "site:target.com inurl:proxy.pac | inurl:wpad.dat | inurl:proxy.conf",
+    "site:target.com inurl:squid.conf | inurl:privoxy | inurl:tinyproxy",
+    "site:target.com inurl:sshd_config | inurl:ssh_config | inurl:authorized_keys",
+    "site:target.com inurl:rdp | inurl:remmina | inurl:xrdp.ini",
+    "site:target.com inurl:teamviewer | inurl:anydesk | inurl:rustdesk"
+  ],
+  "CI/CD & DevOps": [
+    "site:target.com inurl:Jenkinsfile | inurl:.jenkins | inurl:/jenkins/",
+    "site:target.com inurl:.github/workflows | inurl:actions.yml | inurl:ci.yml",
+    "site:target.com inurl:.gitlab-ci.yml | inurl:.travis.yml | inurl:circleci/config.yml",
+    "site:target.com inurl:docker-compose.yml | inurl:docker-compose.yaml | inurl:Dockerfile",
+    "site:target.com inurl:kubernetes | inurl:k8s | inurl:manifests | inurl:deployments",
+    "site:target.com inurl:terraform.tfvars | inurl:terraform.tfstate | inurl:.terraform",
+    "site:target.com inurl:ansible.cfg | inurl:hosts | inurl:playbook.yml | inurl:inventory",
+    "site:target.com inurl:puppet.conf | inurl:site.pp | inurl:hiera.yaml",
+    "site:target.com inurl:chef | inurl:kitchen.yml | inurl:Berksfile",
+    "site:target.com inurl:sonar-project.properties | inurl:/sonar/ | inurl:/nexus/",
+    "site:target.com inurl:/artifacts/ | inurl:/builds/ | inurl:/pipelines/",
+    "site:target.com inurl:.circleci | inurl:buildkite | inurl:drone.yml"
+  ],
+  "Cloud & Container Secrets": [
+    "site:target.com inurl:secrets.yml | inurl:secrets.yaml | inurl:kubeconfig",
+    "site:target.com inurl:helm | inurl:values.yml | inurl:values.yaml",
+    "site:target.com inurl:service-account.json | inurl:credentials.json",
+    "site:target.com \"aws_access_key_id\" | \"aws_secret_access_key\" | \"AKIA\" | \"ASIA\"",
+    "site:target.com \"DefaultEndpointsProtocol\" \"AccountKey\"",
+    "site:target.com \"private_key_id\" \"client_email\"",
+    "site:target.com ext:tfstate | ext:tfstate.backup | ext:tfvars",
+    "site:target.com inurl:.aws/credentials | inurl:.aws/config",
+    "site:target.com inurl:.azure | inurl:azureProfile.json | inurl:az.sess",
+    "site:target.com inurl:.gcloud | inurl:credentials.db | inurl:legacy_credentials"
+  ],
+  "Framework-Specific Config Exposure": [
+    "site:target.com inurl:.env",
+    "site:target.com inurl:config.php | inurl:configuration.php | inurl:config.inc.php",
+    "site:target.com inurl:wp-config.php | inurl:wp-config.php.bak | inurl:wp-config.php.old",
+    "site:target.com inurl:settings.php | inurl:settings.inc.php | inurl:settings.py",
+    "site:target.com inurl:local_settings.py | inurl:settings.py.bak",
+    "site:target.com inurl:database.yml | inurl:secrets.yml | inurl:credentials.yml",
+    "site:target.com inurl:application.conf | inurl:application.ini | inurl:reference.conf",
+    "site:target.com inurl:config.groovy | inurl:application.groovy | inurl:BuildConfig.groovy",
+    "site:target.com inurl:application.yml | inurl:bootstrap.yml",
+    "site:target.com inurl:web.xml | inurl:pom.xml | inurl:build.gradle",
+    "site:target.com inurl:package.json | inurl:.npmrc | inurl:yarn.lock | inurl:package-lock.json",
+    "site:target.com inurl:requirements.txt | inurl:Pipfile | inurl:setup.py | inurl:pyproject.toml",
+    "site:target.com inurl:Gemfile | inurl:Gemfile.lock | inurl:config.ru",
+    "site:target.com inurl:go.mod | inurl:go.sum | inurl:vendor.conf"
+  ],
+  "SSL/TLS & Crypto Material": [
+    "site:target.com ext:pem | ext:key | ext:crt | ext:cer | ext:pfx | ext:p12",
+    "site:target.com \"-----BEGIN RSA PRIVATE KEY-----\" | \"-----BEGIN EC PRIVATE KEY-----\"",
+    "site:target.com \"-----BEGIN OPENSSH PRIVATE KEY-----\" | \"-----BEGIN DSA PRIVATE KEY-----\"",
+    "site:target.com \"-----BEGIN CERTIFICATE-----\" | \"-----BEGIN X509 CERTIFICATE-----\"",
+    "site:target.com inurl:ssl | inurl:tls | inurl:cert | inurl:certificate",
+    "site:target.com inurl:keystore | inurl:truststore | inurl:jks",
+    "site:target.com ext:jks | ext:keystore | ext:p12 | ext:pkcs12"
+  ],
+  "Auth & Session Secrets": [
+    "site:target.com \"JWT_SECRET\" | \"jwt_secret\" | \"JWT_KEY\" | \"jwt_key\"",
+    "site:target.com \"SECRET_KEY\" | \"secret_key\" | \"SECRET_KEY_BASE\"",
+    "site:target.com \"SESSION_SECRET\" | \"session_secret\" | \"SESSION_KEY\"",
+    "site:target.com \"COOKIE_SECRET\" | \"cookie_secret\" | \"CSRF_SECRET\"",
+    "site:target.com \"APP_KEY\" | \"app_key\" | \"APP_SECRET\" | \"app_secret\"",
+    "site:target.com \"ENCRYPTION_KEY\" | \"encryption_key\" | \"CRYPT_KEY\"",
+    "site:target.com \"OAUTH_SECRET\" | \"oauth_secret\" | \"CLIENT_SECRET\"",
+    "site:target.com \"AUTH_SECRET\" | \"auth_secret\" | \"ACCESS_TOKEN_SECRET\""
+  ],
+  "Payment & Messaging API Keys": [
+    "site:target.com \"sk_live_\" | \"sk_test_\"",
+    "site:target.com \"pk_live_\" | \"pk_test_\"",
+    "site:target.com \"STRIPE_SECRET_KEY\" | \"STRIPE_API_KEY\"",
+    "site:target.com \"PAYPAL_CLIENT_ID\" | \"PAYPAL_SECRET\" | \"BRAINTREE_\"",
+    "site:target.com \"TWILIO_ACCOUNT_SID\" | \"TWILIO_AUTH_TOKEN\" | \"TWILIO_API_KEY\"",
+    "site:target.com \"SENDGRID_API_KEY\" | \"SENDGRID_KEY\" | \"MAILGUN_API_KEY\"",
+    "site:target.com \"AWS_SES_\" | \"SMTP_PASSWORD\" | \"EMAIL_PASSWORD\"",
+    "site:target.com \"FIREBASE_API_KEY\" | \"FIREBASE_AUTH_DOMAIN\" | \"FIREBASE_PRIVATE_KEY\"",
+    "site:target.com \"SUPABASE_URL\" | \"SUPABASE_KEY\" | \"SUPABASE_SERVICE_KEY\"",
+    "site:target.com \"SLACK_WEBHOOK\" | \"hooks.slack.com/services\"",
+    "site:target.com \"DISCORD_WEBHOOK\" | \"discord.com/api/webhooks\"",
+    "site:target.com \"heroku\" \"api_key\""
+  ],
+  "Database Connection Strings": [
+    "site:target.com \"mongodb://\" | \"mongodb+srv://\"",
+    "site:target.com \"mysql://\" | \"mysql2://\" | \"mariadb://\"",
+    "site:target.com \"postgres://\" | \"postgresql://\" | \"psql://\"",
+    "site:target.com \"redis://\" | \"rediss://\" | \"amqp://\" | \"amqps://\"",
+    "site:target.com \"jdbc:\" | \"jdbc:mysql://\" | \"jdbc:postgresql://\"",
+    "site:target.com \"sqlserver://\" | \"mssql://\" | \"oracle://\" | \"db2://\"",
+    "site:target.com \"DATABASE_URL=\" | \"DB_CONNECTION=\" | \"DB_HOST=\" \"DB_PASSWORD=\"",
+    "site:target.com \"MONGO_URI=\" | \"MONGODB_URI=\" | \"REDIS_URL=\""
+  ],
+  "Message Queues & Brokers": [
+    "site:target.com inurl:rabbitmq | inurl:15672 | inurl:kafka-manager",
+    "site:target.com inurl:activemq | inurl:8161/admin"
+  ],
+  "Internal Network & Infrastructure": [
+    "site:target.com inurl:hosts | inurl:hosts.txt | inurl:host.conf",
+    "site:target.com inurl:network.conf | inurl:interfaces | inurl:resolv.conf",
+    "site:target.com inurl:passwd | inurl:shadow | inurl:group | inurl:sudoers",
+    "site:target.com inurl:smb.conf | inurl:exports | inurl:fstab",
+    "site:target.com inurl:ssh_config | inurl:sshd_config | inurl:authorized_keys",
+    "site:target.com inurl:known_hosts | inurl:id_rsa | inurl:id_dsa | inurl:id_ecdsa",
+    "site:target.com inurl:iptables | inurl:ufw | inurl:firewall",
+    "site:target.com inurl:crontab | inurl:cron.d | inurl:cron.daily | inurl:cron.hourly",
+    "site:target.com inurl:ldap.conf | inurl:slapd.conf | inurl:ldaprc",
+    "site:target.com inurl:krb5.conf | inurl:kdc.conf | inurl:kerberos"
+  ],
+  "Monitoring & APM": [
+    "site:target.com inurl:prometheus.yml | inurl:alertmanager.yml | inurl:grafana.ini",
+    "site:target.com inurl:zabbix | inurl:nagios | inurl:cacti | inurl:icinga",
+    "site:target.com inurl:newrelic.yml | inurl:datadog | inurl:sentry.conf",
+    "site:target.com inurl:elastic | inurl:elasticsearch.yml | inurl:kibana.yml",
+    "site:target.com inurl:logstash.conf | inurl:filebeat.yml | inurl:metricbeat",
+    "site:target.com inurl:splunk | inurl:inputs.conf | inurl:outputs.conf"
+  ],
+  "IDE & Editor Configs": [
+    "site:target.com inurl:.vscode/settings.json | inurl:.vscode/launch.json",
+    "site:target.com inurl:.idea | inurl:workspace.xml | inurl:tasks.xml",
+    "site:target.com inurl:.sublime-project | inurl:.sublime-workspace",
+    "site:target.com inurl:.editorconfig | inurl:.gitattributes | inurl:.gitignore",
+    "site:target.com inurl:.eslintrc | inurl:.prettierrc | inurl:tsconfig.json",
+    "site:target.com inurl:launch.json | inurl:settings.json | inurl:keybindings.json"
+  ],
+  "Mobile & IoT Configs": [
+    "site:target.com inurl:AndroidManifest.xml | inurl:strings.xml | inurl:config.xml",
+    "site:target.com inurl:Info.plist | inurl:GoogleService-Info.plist",
+    "site:target.com inurl:build.gradle | inurl:local.properties | inurl:proguard-rules",
+    "site:target.com inurl:Podfile | inurl:Podfile.lock | inurl:Info.plist",
+    "site:target.com inurl:config.xml | inurl:config.json | inurl:manifest.json"
+  ],
+  "Misc Misconfigurations": [
+    "site:target.com inurl:phpinfo.php | inurl:info.php | inurl:php_info",
+    "site:target.com inurl:server-status | inurl:server-info | inurl:status?full=true",
+    "site:target.com inurl:actuator | inurl:health | inurl:env | inurl:metrics | inurl:trace",
+    "site:target.com inurl:dump | inurl:mappings | inurl:beans | inurl:configprops",
+    "site:target.com inurl:api-docs | inurl:swagger-resources | inurl:v2/api-docs",
+    "site:target.com inurl:/.well-known/ | inurl:security.txt | inurl:humans.txt",
+    "site:target.com inurl:/.well-known/openid-configuration",
+    "site:target.com inurl:/.well-known/jwks.json",
+    "site:target.com inurl:crossdomain.xml | inurl:clientaccesspolicy.xml",
+    "site:target.com inurl:robots.txt | inurl:sitemap.xml | inurl:sitemap_index.xml",
+    "site:target.com inurl:README.md | inurl:README | inurl:CHANGELOG | inurl:LICENSE",
+    "site:target.com inurl:INSTALL | inurl:INSTALL.txt | inurl:UPGRADE | inurl:TODO",
+    "site:target.com inurl:upload | inurl:uploads | inurl:files/ intitle:\"index of\"",
+    "site:target.com inurl:tmp | inurl:temp intitle:\"index of\""
+  ],
+  "Hardcoded Credentials in Scripts": [
+    "site:target.com ext:sh | ext:bsh | ext:csh | ext:ksh | ext:bash | ext:zsh",
+    "site:target.com ext:ps1 | ext:bat | ext:cmd | ext:vbs | ext:wsf",
+    "site:target.com ext:py | ext:pyc | ext:pyo | ext:ipynb",
+    "site:target.com ext:js | ext:jsx | ext:ts | ext:tsx | ext:coffee",
+    "site:target.com ext:rb | ext:erb | ext:haml | ext:slim",
+    "site:target.com ext:go | ext:rs | ext:java | ext:scala | ext:kt",
+    "site:target.com ext:php | ext:php3 | ext:php4 | ext:php5 | ext:phtml",
+    "site:target.com ext:pl | ext:pm | ext:cgi | ext:fcgi",
+    "site:target.com \"password=\" | \"passwd=\" | \"pwd=\" | \"pass=\" | \"secret=\"",
+    "site:target.com \"api_key=\" | \"apikey=\" | \"api_secret=\" | \"secret_key=\"",
+    "site:target.com \"auth_token=\" | \"access_token=\" | \"refresh_token=\"",
+    "site:target.com \"Authorization: Basic\" | \"Authorization: Bearer\"",
+    "site:target.com \"DB_PASSWORD=\" | \"DB_PASS=\" | \"DATABASE_PASSWORD=\"",
+    "site:target.com \"SMTP_PASS=\" | \"EMAIL_PASS=\" | \"MAIL_PASSWORD=\"",
+    "site:target.com \"ssh_password=\" | \"ftp_password=\" | \"sftp_password=\""
+  ],
+  "Subdomain & Environment Discovery": [
+    "site:*.target.com -site:www.target.com inurl:staging | inurl:dev | inurl:test | inurl:uat | inurl:qa"
+  ]
+}
