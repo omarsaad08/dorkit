@@ -1,6 +1,6 @@
 # DorkIt
 
-A simple local web app for browsing and searching Google dork queries.
+A simple local web app for browsing and searching Google dork queries. You can access it publicly on: https://omarsaad08.github.io/dorkit/
 
 ## Run locally
 
